@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Chi tiết đơn hàng #ORD-002</title>
+    <link rel="stylesheet" href="/style.css/gg.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+
+    <nav class="sidebar">
+        <div class="brand">MyStore Admin</div>
+        <ul>
+            <li><a href="trangchu.html" class="menu-item"><i class="fas fa-home"></i> Trang Chủ</a></li>
+            <li><a href="trangdonhang.html" class="menu-item active"><i class="fas fa-box"></i> Đơn hàng</a></li>
+            <li><a href="trangthanhtoan.html" class="menu-item"><i class="fas fa-wallet"></i> Thanh toán</a></li>
+            <li><a href="#" class="menu-item"><i class="fas fa-user"></i> Tài khoản</a></li>
+        </ul>
+    </nav>
+
+    <main class="main-content">
+        <div style="margin-bottom: 20px;">
+            <a href="index.html" style="color: var(--primary-color);"><i class="fas fa-arrow-left"></i> Quay lại danh sách</a>
+        </div>
+
+        <header class="header">
+            <div>
+                <h2>Chi tiết đơn hàng #ORD-002</h2>
+                <div class="order-meta">
+                    <span>Ngày đặt: 19/05/2024</span>
+                    <span>Trạng thái: <span class="badge badge-warning">Đang giao hàng</span></span>
+                </div>
+            </div>
+            <button class="btn btn-danger" disabled style="opacity: 0.6; cursor: not-allowed;">Hủy đơn hàng</button>
+        </header>
+
+        <div class="order-summary-grid">
+            <div style="flex: 2;">
+                <div class="card">
+                    <div class="card-header">Sản phẩm đã mua</div>
+                    <table style="margin-top: -15px;">
+                        <thead>
+                            <tr>
+                                <th>Sản phẩm</th>
+                                <th>Giá</th>
+                                <th>Số lượng</th>
+                                <th>Thành tiền</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td>
+                                    <div style="display: flex; align-items: center;">
+                                        <img src="/anh/download.webp" alt="Product" style="margin-right: 10px; border-radius: 5px;">
+                                        <div>
+                                            <strong>Áo thun Basic</strong><br>
+                                            <small>Size: L, Màu: Trắng</small>
+                                        </div>
+                                    </div>
+                                </td>
+                                <td>200.000đ</td>
+                                <td>2</td>
+                                <td>400.000đ</td>
+                            </tr>
+                             <tr>
+                                <td>
+                                    <div style="display: flex; align-items: center;">
+                                        <img src="/anh/shopping.webp" alt="Product" style="margin-right: 10px; border-radius: 5px;">
+                                        <div>
+                                            <strong>Quần Jean Slimfit</strong><br>
+                                            <small>Size: 32, Màu: Xanh</small>
+                                        </div>
+                                    </div>
+                                </td>
+                                <td>550.000đ</td>
+                                <td>1</td>
+                                <td>550.000đ</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+
+                <div class="card">
+                    <div class="card-header">Theo dõi vận chuyển</div>
+                    <p>Đơn vị vận chuyển: <strong>Giao Hàng Nhanh</strong> | Mã vận đơn: <strong>GHN123456789</strong></p>
+                    <div class="tracking-timeline">
+                        <div class="timeline-item">
+                            <strong>Đang giao hàng</strong>
+                            <p>Nhân viên đang giao hàng đến bạn.</p>
+                            <span class="timeline-date">20/05/2024 - 08:30</span>
+                        </div>
+                        <div class="timeline-item">
+                            <strong>Đã đến trạm giao nhận Quận 1</strong>
+                            <p>Đơn hàng đã đến kho cục bộ.</p>
+                            <span class="timeline-date">19/05/2024 - 20:15</span>
+                        </div>
+                         <div class="timeline-item">
+                            <strong>Đã lấy hàng</strong>
+                            <p>Đơn vị vận chuyển đã lấy hàng từ kho.</p>
+                            <span class="timeline-date">19/05/2024 - 14:00</span>
+                        </div>
+                         <div class="timeline-item" style="color: #999;"> <strong>Đã xác nhận đơn hàng</strong>
+                            <span class="timeline-date">19/05/2024 - 10:00</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div style="flex: 1;">
+                <div class="card">
+                    <div class="card-header">Thông tin thanh toán</div>
+                    <div class="summary-totals">
+                        <div class="summary-row"><span>Tạm tính:</span> <span>950.000đ</span></div>
+                        <div class="summary-row"><span>Phí vận chuyển:</span> <span>30.000đ</span></div>
+                        <div class="summary-row"><span>Giảm giá:</span> <span style="color: var(--success);">-50.000đ</span></div>
+                        <div class="summary-row total-row" style="margin-top: 15px; padding-top: 15px; border-top: 1px solid #eee;">
+                            <span>Tổng cộng:</span> <span>930.000đ</span>
+                        </div>
+                        <div style="margin-top: 20px; text-align: left;">
+                            <p><strong>Phương thức:</strong> Thanh toán khi nhận hàng (COD)</p>
+                             <p><strong>Trạng thái:</strong> <span class="badge badge-warning">Chưa thanh toán</span></p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="card">
+                    <div class="card-header">Địa chỉ giao hàng</div>
+                    <p><strong>Lê Văn C</strong></p>
+                    <p>0909 123 456</p>
+                    <p>123 Đường Nguyễn Huệ, Phường Bến Nghé, Quận 1, TP. Hồ Chí Minh</p>
+                </div>
+            </div>
+        </div>
+
+    </main>
+</body>
+</html>

@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Thanh toán & Lịch sử</title>
+    <link rel="stylesheet" href="/style.css/gg.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+
+    <nav class="sidebar">
+        <div class="brand">MyStore Admin</div>
+        <ul>
+            <li><a href="trangchu.html" class="menu-item"><i class="fas fa-home"></i> Dashboard</a></li>
+            <li><a href="trangdonhang.html" class="menu-item"><i class="fas fa-box"></i> Đơn hàng</a></li>
+            <li><a href="trangthanhtoan.html" class="menu-item active"><i class="fas fa-wallet"></i> Thanh toán</a></li>
+            <li><a href="#" class="menu-item"><i class="fas fa-user"></i> Tài khoản</a></li>
+        </ul>
+    </nav>
+
+    <main class="main-content">
+        <header class="header">
+            <h2>Thanh toán & Lịch sử giao dịch</h2>
+        </header>
+
+        <div style="display: flex; gap: 30px;">
+            <div style="flex: 1;">
+                <div class="card" style="border: 2px solid var(--warning);">
+                    <div class="card-header">Hóa đơn cần thanh toán</div>
+                    <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 20px;">
+                        <div>
+                            <strong>Đơn hàng #ORD-004 (Trả sau)</strong><br>
+                            <small class="text-light">Hạn thanh toán: 25/05/2024</small>
+                        </div>
+                        <div style="font-size: 1.5rem; font-weight: bold; color: var(--primary-color);">1.200.000đ</div>
+                    </div>
+
+                    <h4 style="margin-bottom: 15px;">Chọn phương thức thanh toán:</h4>
+                    <div class="payment-methods">
+                        <div class="method-card selected">
+                            <i class="fas fa-credit-card method-icon" style="color: #1a1f71;"></i>
+                            <div>Thẻ Quốc tế<br>(Visa/Master)</div>
+                        </div>
+                        <div class="method-card">
+                            <i class="fas fa-qrcode method-icon" style="color: #d63031;"></i>
+                            <div>Ví MoMo<br>QR Code</div>
+                        </div>
+                        <div class="method-card">
+                             <i class="fas fa-university method-icon" style="color: #00b894;"></i>
+                            <div>Chuyển khoản<br>Ngân hàng</div>
+                        </div>
+                    </div>
+                    <button class="btn btn-primary" style="width: 100%; padding: 15px; font-size: 1.1rem;">Thanh toán ngay 1.200.000đ</button>
+                </div>
+            </div>
+
+            <div class="card" style="flex: 1.5;">
+                <div class="card-header">Lịch sử giao dịch</div>
+                <div class="table-container">
+                    <table>
+                        <thead>
+                            <tr>
+                                <th>Mã GD</th>
+                                <th>Ngày</th>
+                                <th>Loại</th>
+                                <th>Số tiền</th>
+                                <th>Trạng thái</th>
+                                <th>Hóa đơn</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td>TRX-98765</td>
+                                <td>20/05/2024</td>
+                                <td>Thanh toán #ORD-001</td>
+                                <td style="color: var(--success);">+1.500.000đ</td>
+                                <td><span class="badge badge-success">Thành công</span></td>
+                                <td><a href="#" class="btn btn-outline" style="padding: 5px 10px; font-size: 0.8rem;"><i class="fas fa-file-pdf"></i> PDF</a></td>
+                            </tr>
+                            <tr>
+                                <td>TRX-98764</td>
+                                <td>18/05/2024</td>
+                                <td>Thanh toán #ORD-003</td>
+                                <td style="color: var(--success);">+800.000đ</td>
+                                <td><span class="badge badge-success">Thành công</span></td>
+                                <td><a href="#" class="btn btn-outline" style="padding: 5px 10px; font-size: 0.8rem;"><i class="fas fa-file-pdf"></i> PDF</a></td>
+                            </tr>
+                             <tr>
+                                <td>TRX-98760</td>
+                                <td>15/05/2024</td>
+                                <td>Hoàn tiền #ORD-999</td>
+                                <td style="color: var(--danger);">-300.000đ</td>
+                                <td><span class="badge badge-primary">Đã hoàn tiền</span></td>
+                                <td>-</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+        </div>
+
+    </main>
+</body>
+</html>
